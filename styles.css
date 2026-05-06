@@ -31,7 +31,7 @@ main {
 }
 
 .pt-20 {
-    padding-top: 2rem !important
+  padding-top: 2rem !important
 }
 
 
@@ -163,15 +163,15 @@ button:focus {
   bottom: 0;
 }
 
-.menu-toggle:checked + .menu-icon span {
+.menu-toggle:checked+.menu-icon span {
   background: transparent;
 }
 
-.menu-toggle:checked + .menu-icon span::before {
+.menu-toggle:checked+.menu-icon span::before {
   transform: translateY(8px) rotate(45deg);
 }
 
-.menu-toggle:checked + .menu-icon span::after {
+.menu-toggle:checked+.menu-icon span::after {
   transform: translateY(-8px) rotate(-45deg);
 }
 
@@ -183,7 +183,7 @@ section {
 }
 
 .hero {
-    min-height: calc(100vh - var(--nav-height));
+  min-height: calc(100vh - var(--nav-height));
   padding-top: calc(var(--nav-height) + 2rem);
   position: relative;
   overflow: hidden;
@@ -417,9 +417,17 @@ section {
   font-weight: 700;
 }
 
-.red { background: var(--primary); }
-.yellow { background: var(--secondary); }
-.blue { background: var(--accent); }
+.red {
+  background: var(--primary);
+}
+
+.yellow {
+  background: var(--secondary);
+}
+
+.blue {
+  background: var(--accent);
+}
 
 .eventos {
   background: var(--secondary);
@@ -508,7 +516,7 @@ section {
     min-height: auto;
   }
 
- 
+
 
   .hero-left h1 {
     max-width: 100%;
@@ -570,7 +578,7 @@ section {
     width: 100%;
   }
 
-  .nav-links li + li {
+  .nav-links li+li {
     margin-top: 0.5rem;
   }
 
@@ -581,9 +589,9 @@ section {
     color: white;
   }
 
-.menu-toggle:checked ~ .nav-links {
-  display: flex !important;
-}
+  .menu-toggle:checked~.nav-links {
+    display: flex !important;
+  }
 
   .hero-left {
     padding: 0;
@@ -681,7 +689,7 @@ section {
 
 
 
-section + section::before {
+section+section::before {
   content: "";
   position: absolute;
   top: 0;
@@ -729,9 +737,20 @@ section + section::before {
   transition: all 0.25s ease;
 }
 
-.red { background: var(--primary); transform: rotate(-3deg); }
-.yellow { background: var(--secondary); transform: rotate(2deg); }
-.blue { background: var(--accent); transform: rotate(-1deg); }
+.red {
+  background: var(--primary);
+  transform: rotate(-3deg);
+}
+
+.yellow {
+  background: var(--secondary);
+  transform: rotate(2deg);
+}
+
+.blue {
+  background: var(--accent);
+  transform: rotate(-1deg);
+}
 
 .btn {
   transition: all 0.2s ease;
@@ -760,7 +779,7 @@ section + section::before {
 .hero::before {
   content: "";
   position: absolute;
-   top: calc(var(--nav-height) + 1rem);
+  top: calc(var(--nav-height) + 1rem);
   left: 60px;
   left: 60px;
   width: 80px;
@@ -785,7 +804,8 @@ section + section::before {
 
 
 .site-nav {
-  background: var(--light); /* antes primary */
+  background: var(--light);
+  /* antes primary */
   color: var(--dark);
   border-bottom: 6px solid black;
   box-shadow: 0 8px 0 black;
@@ -886,7 +906,9 @@ section + section::before {
 }
 
 @media (max-width: 720px) {
-  :root { --nav-height: 70px; }
+  :root {
+    --nav-height: 70px;
+  }
 }
 
 /* FOOTER */
